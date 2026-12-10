@@ -1,0 +1,11 @@
+@RaizesDoNordesteApi_HostAddress = http://localhost:5105
+
+GET {{RaizesDoNordesteApi_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{RaizesDoNordesteApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
